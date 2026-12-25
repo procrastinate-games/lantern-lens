@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#20152b" />
+    <link rel="icon" href="data:," />
+    <title>Lantern Lens</title>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>
+          <svg
+            viewBox="0 0 42 48"
+            fill="none"
+            stroke="currentColor"
+            stroke-linejoin="round"
+            stroke-width="2.4"
+          >
+            <circle cx="21" cy="7" r="5" />
+            <path d="M7 14L21 8 35 14Z M9 15h24l-3 21H12Z M8 37h26M21 39v7M16 40v4M26 40v4" />
+            <path fill="currentColor" d="M21 17q0 7 6 8-6 2-6 8-1-6-6-8 5-1 6-8Z" /></svg
+          ><span data-i="title"></span>
+        </h1>
+        <nav>
+          <button id="sound" data-icon="sound"></button>
+          <button id="pause" data-icon="pause"></button>
+          <button id="globe" data-icon="globe" aria-label="Language / Язык"><b id="lang"></b></button>
+        </nav>
+      </header>
+      <section id="hud">
+        <div class="stat">
+          <i data-icon="clock"></i>
+          <div><small data-i="time"></small><b id="time">2:00</b></div>
+        </div>
+        <div id="title">
+          <div id="progress"></div>
+          <strong id="name"></strong>
+        </div>
+        <div class="stat">
+          <i data-icon="star"></i>
+          <div><small data-i="score"></small><b id="score">0</b></div>
+        </div>
+      </section>
+      <section id="stage">
+        <div id="glass"></div>
+        <div id="match"></div>
+        <div id="pickers"><button id="p0">1</button><button id="p1">2</button><button id="p2">3</button></div>
+      </section>
+      <footer>
+        <div id="message" role="status"></div>
+        <div id="pad">
+          <button id="undo" data-icon="undo"><span data-i="undo"></span></button>
+          <button id="left" class="turn" data-icon="left"><span data-i="left"></span></button>
+          <button id="flip" class="turn" data-icon="flip"><span data-i="flip"></span></button>
+          <button id="right" class="turn" data-icon="right"><span data-i="right"></span></button>
+          <button id="hint" data-icon="hint"><span data-i="hint"></span></button>
+        </div>
+        <div id="note"></div>
+      </footer>
+      <small id="version"></small>
+    </main>
+    <div id="veil" hidden>
+      <section role="dialog" aria-modal="true" id="panel" aria-labelledby="heading">
+        <h2 id="heading"></h2>
+        <div id="languages">
+          <button id="en" lang="en">English</button><button id="ru" lang="ru">Русский</button>
+        </div>
+        <div id="help">
+          <p data-i="help"></p>
+          <p data-i="controls"></p>
+          <p data-i="rules"></p>
+          <button id="resume" class="primary" data-i="resume"></button
+          ><button id="restart" data-i="restart"></button>
+        </div>
+        <div id="result">
+          <p id="count"></p>
+          <p id="bonus"></p>
+          <p id="total"></p>
+          <p id="record"></p>
+          <button id="again" class="primary" data-i="again"></button>
+        </div>
+      </section>
+    </div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

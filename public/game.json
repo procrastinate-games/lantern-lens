@@ -1,29 +1,25 @@
 {
   "schemaVersion": 1,
-  "slug": "game-template",
-  "status": "draft",
-  "title": "Your game title",
-  "shortDescription": "A short invitation to play.",
-  "description": "Describe the player, goal, and main challenge in two or three sentences.",
-  "primaryCategory": "Casual",
-  "categories": [
-    "Casual"
-  ],
-  "dimension": "2D",
+  "slug": "lantern-lens",
+  "status": "published",
+  "title": "Lantern Lens",
+  "shortDescription": "Turn carved jewels into six shadow pictures before the lanterns go out.",
+  "description": "Take a seat in a lantern maker’s workshop and turn tiny sculptures to fill the outlines on a paper screen. Rotate each piece or show its side to cast a different shadow. You have two minutes to finish six pictures, from a cottage to a moon moth.",
+  "primaryCategory": "Puzzle",
+  "categories": ["Puzzle", "Casual"],
+  "dimension": "3D",
   "controls": [
-    "Describe keyboard controls.",
-    "Describe touch controls."
+    "Select a piece with 1–3. Press Left or Right to turn it, Up to show its side, Z to undo, H for a hint and Escape to pause.",
+    "Tap a sculpture or its number, then use the turn buttons. You can also swipe across a sculpture to turn it or swipe vertically to change the face."
   ],
   "languages": "English, Russian",
-  "saveNote": "Describe what is saved locally.",
-  "coverAlt": "Describe the game cover.",
-  "accent": "lime",
+  "saveNote": "Best score, language and sound settings are saved in this browser when local storage is available.",
+  "coverAlt": "Jewel sculptures on brass stands cast a cottage shadow against a glowing paper screen in a lantern workshop.",
+  "accent": "coral",
   "startQuery": "",
   "featured": false,
   "showSource": false,
-  "supportedDevices": [
-    "desktop",
-    "mobile"
-  ],
-  "useCustomDomain": true
+  "supportedDevices": ["desktop", "mobile"],
+  "useCustomDomain": true,
+  "lastModified": "2026-12-25"
 }
